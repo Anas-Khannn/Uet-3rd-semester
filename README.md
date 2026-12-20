@@ -11,10 +11,27 @@ Assignments, lab work, and submissions for my 3rd semester at UET Peshawar.
 ```text
 3rd Semester/
 ├── Coal Lab/
+│   ├── 25pwcs1691-AnasKhan-Ass(1)-CS(B).pdf
+│   └── 25pwcs1691-AnasKhan-Lab(1-4)-CS(B).pdf
 ├── Data Structure Theory/
+│   └── 25pwcs1691-AnasKhan-Ass(2)-CS(B).pdf
 ├── Probability & Statistics/
+│   ├── 25pwcs1691-AnasKhan-Ass(1)-CS(B).docx
+│   ├── 25pwcs1691-AnasKhan-Ass(1)-CS(B).pdf
+│   └── 25pwcs1691-AnasKhan-Ass(1)-Survey-Responses-CS(B).xlsx
 ├── Software Engineering/
+│   ├── 25pwcs1691-AnasKhan-Ass(1)-CS(B).docx
+│   ├── 25pwcs1691-AnasKhan-Ass(1)-CS(B).pdf
+│   ├── 25pwcs1691-AnasKhan-Ass(2)-CS(B).docx
+│   ├── 25pwcs1691-AnasKhan-Ass(2)-CS(B).pdf
+│   ├── 25pwcs1691-AnasKhan-Ass(3)-CS(B).docx
+│   └── 25pwcs1691-AnasKhan-Ass(3)-CS(B).pdf
 └── Theory of Automata/
+    ├── 25pwcs1691-AnasKhan-Ass(1)-CS(B).docx
+    ├── 25pwcs1691-AnasKhan-Ass(1)-CS(B).pdf
+    ├── 25pwcs1691-AnasKhan-Ass(3)-CS(B).docx
+    ├── 25pwcs1691-AnasKhan-Ass(3)-CS(B).pdf
+    └── Assignment 1 - Task Sheet.pdf
 ```
 
 Submission files follow one naming pattern: `25pwcs1691-AnasKhan-Ass(<n>)-CS(B).<ext>`.
