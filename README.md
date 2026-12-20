@@ -11,6 +11,10 @@ Coursework, assignments, and lab submissions for my 3rd semester at UET.
 ### Coal Lab
 - `25pwcs1691-AnasKhan-Lab(1-4)-CS(B).pdf` — Lab 1–4 submission
 
+### Data Structure Theory
+- `25pwcs1691-AnasKhan-Ass(1)-Coal-CS(B).docx.pdf` — Assignment 1
+- `25pwcs1691-AnasKhan-Ass(2)-DS-CS(B).pdf` — Assignment 2
+
 ### Probability & Statistics
 - `25pwcs1691-AnasKhan-Ass(1)-CS(B).pdf` — Assignment 1 (PDF export)
 - `25pwcs1691-AnasKhan-Ass(1)-CS(B).pdf.docx` — Assignment 1 (Word source)
